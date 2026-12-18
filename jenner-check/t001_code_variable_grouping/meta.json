@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_code_variable_grouping",
+  "source_file": "Code.sas",
+  "source_blob_sha": "e54809236b3337a667b21bb4fc3aea57dd1fef39",
+  "source_commit": "0e20c4bc507077b2dce454ca57ddbabb83f59c40",
+  "notes": "Code.sas variable grouping (CONTENTS, PRINT, 17 paired sum() recodes, DROP range); the original libname path and the sas7bdat are replaced by a 4-row mock of School_violence_dataset in autoexec.sas; the explanatory comment block is omitted from script.sas"
+}

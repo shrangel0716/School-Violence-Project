@@ -1,0 +1,91 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* small mock of School_violence_dataset with the columns Code.sas reads */
+4          libname School ".";
+NOTE: Libref SCHOOL was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_9380dc92bf1c4f6594275759845f49a6
+5          data School.School_violence_dataset;
+6            input C0280 C0306 C0308 C0688_R C0374 C0390 C0392 C0394 C0396 C0398 C0400 C0402 C0404 C0406 C0408 C0410 C0412
+7                  C0414 C0416 C0418 C0420 C0422 C0424 C0426 C0428 C0430 C0432 C0434 C0436 C0438 C0440 C0442 C0444 C0446 C0448 C0450 C0452 C0454 C0456 REPFWT1 IC1;
+8            /* the unused odd-numbered slots in the C0390-C0456 range */
+9            retain C0391 C0393 C0395 C0397 C0399 C0401 C0403 C0405 C0407 C0409 C0411 C0413 C0415 C0417 C0419 C0421 C0423 C0425 C0427 C0429 C0431 C0433 C0435 C0437 C0439 C0441 C0443 C0445 C0447 C0449 C0451 C0453 C0455 .;
+10           datalines;
+15         ;
+16         run;
+
+NOTE: The data set SCHOOL.SCHOOL_VIOLENCE_DATASET has 4 observations and 74 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         Proc contents data = School.School_violence_dataset;
+19         run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         Proc print data = School.School_violence_dataset (obs=50);
+22         run;
+
+NOTE: There were 4 observations read from the data set SCHOOL.SCHOOL_VIOLENCE_DATASET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24         Data School.Subset;
+25            Set School.School_violence_dataset (Drop= REPFWT: IC:);
+26
+27              Removal_No_Services = sum(C0390 + C0392);
+28         	 Removal_Tutoring = sum(C0394 + C0396);
+29         	 Transfer_Specialize = sum(C0398 + C0400);
+30         	 Transfer_Regular = sum(C0402 + C0404);
+31         	 Outside_Suspend_No_Services = sum(C0406 + C0408);
+32         	 Outside_Suspend_With_Services = sum(C0410 + C0412);
+33         	 Inside_Suspend_No_Services = sum(C0414 + C0416);
+34         	 Inside_Suspend_With_Services = sum(C0418 + C0420);
+35              Referral_School_Counselor  = sum(C0422 + C0424);
+36         	 Inside_Disciplinary_Plan = sum(C0426 + C0428);
+37              Outside_Disciplinary_Plan = sum(C0430 + C0432);
+38         	 BusPrivilege_Loss_Misbehavior = sum(C0434 + C0436);
+39         	 Corporal_Punishment = sum(C0438 + C0440);
+40         	 School_Probation = sum(C0442 + C0444);
+41         	 Detention_Saturday_School = sum(C0446 + C0448);
+42         	 Student_Privileges_Loss = sum(C0450 + C0452);
+43         	 Require_Community_Service = sum(C0454 + C0456);
+44
+45         	 Drop C0390-C0456;
+46         run;
+
+NOTE: There were 4 observations read from the data set SCHOOL.SCHOOL_VIOLENCE_DATASET.
+NOTE: The data set SCHOOL.SUBSET has 4 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+47
+48         Proc contents data=School.Subset;
+49         run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+50
+51         Proc print data=School.Subset (obs=50);
+52         run;
+
+NOTE: There were 4 observations read from the data set SCHOOL.SUBSET.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,16 @@
+/* cap input rows for the captured run */
+options obs=100;
+/* small mock of School_violence_dataset with the columns Code.sas reads */
+libname School ".";
+data School.School_violence_dataset;
+  input C0280 C0306 C0308 C0688_R C0374 C0390 C0392 C0394 C0396 C0398 C0400 C0402 C0404 C0406 C0408 C0410 C0412
+        C0414 C0416 C0418 C0420 C0422 C0424 C0426 C0428 C0430 C0432 C0434 C0436 C0438 C0440 C0442 C0444 C0446 C0448 C0450 C0452 C0454 C0456 REPFWT1 IC1;
+  /* the unused odd-numbered slots in the C0390-C0456 range */
+  retain C0391 C0393 C0395 C0397 C0399 C0401 C0403 C0405 C0407 C0409 C0411 C0413 C0415 C0417 C0419 C0421 C0423 C0425 C0427 C0429 C0431 C0433 C0435 C0437 C0439 C0441 C0443 C0445 C0447 C0449 C0451 C0453 C0455 .;
+  datalines;
+1 2 2 1 5 1 1 1 2 2 -1 1 1 1 2 2 -1 1 1 1 1 1 2 2 -1 1 1 1 2 2 -1 1 1 1 2 2 -1 1 1 10 1
+2 2 2 2 4 1 2 2 -1 1 1 1 1 1 1 2 -1 1 2 1 1 1 1 2 -1 1 1 1 2 2 -1 1 1 1 1 2 -1 1 2 11 1
+3 1 2 3 3 2 -1 1 1 1 2 2 -1 1 1 1 2 2 -1 1 1 1 1 2 -1 1 2 1 1 2 -1 1 1 1 2 2 -1 1 1 12 1
+1 2 1 4 2 1 1 2 -1 2 -1 1 1 1 2 1 1 1 1 2 -1 1 1 1 2 1 1 1 1 2 -1 1 2 1 1 1 1 2 -1 13 1
+;
+run;
