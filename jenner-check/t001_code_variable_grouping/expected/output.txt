@@ -1,0 +1,244 @@
+                                                   The Jenner System               18:03 Friday, December 18, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                    Data Set Name        SCHOOL.SCHOOL_VIOLENCE_DATASET    Observations          4
+                    Member Type          DATA                              Variables             74
+                    Engine               PARQUET                           Indexes               0
+                    Created              12/18/2026 18:03:09               Observation Length    592
+                    Last Modified        12/18/2026 18:03:09               Deleted Observations  0
+                    Protection                                             Compressed            NO
+                    Data Set Type                                          Sorted                NO
+                    Label
+                    Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+                                Data Set Page Size  49152
+                                Max Obs per Page    82
+                                Filename            ././school_violence_dataset.parquet
+                                Release Created     1.5.144
+                                Host Created        LINUX
+                                Inode Number        16548025
+                                Access Permission   rw-r--r--
+                                File Size (bytes)   44063
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              1    C0280       Num       8
+                                              2    C0306       Num       8
+                                              3    C0308       Num       8
+                                              5    C0374       Num       8
+                                              6    C0390       Num       8
+                                             42    C0391       Num       8
+                                              7    C0392       Num       8
+                                             43    C0393       Num       8
+                                              8    C0394       Num       8
+                                             44    C0395       Num       8
+                                              9    C0396       Num       8
+                                             45    C0397       Num       8
+                                             10    C0398       Num       8
+                                             46    C0399       Num       8
+                                             11    C0400       Num       8
+                                             47    C0401       Num       8
+                                             12    C0402       Num       8
+                                             48    C0403       Num       8
+                                             13    C0404       Num       8
+                                             49    C0405       Num       8
+                                             14    C0406       Num       8
+                                             50    C0407       Num       8
+                                             15    C0408       Num       8
+                                             51    C0409       Num       8
+                                             16    C0410       Num       8
+                                             52    C0411       Num       8
+                                             17    C0412       Num       8
+                                             53    C0413       Num       8
+                                             18    C0414       Num       8
+                                             54    C0415       Num       8
+                                             19    C0416       Num       8
+                                             55    C0417       Num       8
+                                             20    C0418       Num       8
+                                             56    C0419       Num       8
+                                             21    C0420       Num       8
+                                             57    C0421       Num       8
+                                             22    C0422       Num       8
+                                             58    C0423       Num       8
+                                             23    C0424       Num       8
+                                             59    C0425       Num       8
+                                             24    C0426       Num       8
+                                             60    C0427       Num       8
+                                             25    C0428       Num       8
+                                             61    C0429       Num       8
+                                             26    C0430       Num       8
+                                             62    C0431       Num       8
+                                             27    C0432       Num       8
+                                             63    C0433       Num       8
+                                             28    C0434       Num       8
+                                             64    C0435       Num       8
+                                             29    C0436       Num       8
+                                             65    C0437       Num       8
+                                             30    C0438       Num       8
+                                             66    C0439       Num       8
+                                             31    C0440       Num       8
+                                             67    C0441       Num       8
+                                             32    C0442       Num       8
+                                             68    C0443       Num       8
+                                             33    C0444       Num       8
+                                             69    C0445       Num       8
+                                             34    C0446       Num       8
+                                             70    C0447       Num       8
+                                             35    C0448       Num       8
+                                             71    C0449       Num       8
+                                             36    C0450       Num       8
+                                             72    C0451       Num       8
+                                             37    C0452       Num       8
+                                             73    C0453       Num       8
+                                             38    C0454       Num       8
+                                             74    C0455       Num       8
+                                             39    C0456       Num       8
+                                              4    C0688_R     Num       8
+                                             41    IC1         Num       8
+                                             40    REPFWT1     Num       8
+
+
+                                                   The Jenner System               18:03 Friday, December 18, 2026     2
+
+Obs    C0280    C0306    C0308    C0688_R    C0374    C0390    C0392    C0394    C0396    C0398    C0400    C0402
+
+ 1       1        2        2         1         5        1         1       1         2       2        -1       1
+ 2       2        2        2         2         4        1         2       2        -1       1         1       1
+ 3       3        1        2         3         3        2        -1       1         1       1         2       2
+ 4       1        2        1         4         2        1         1       2        -1       2        -1       1
+
+Obs    C0404    C0406    C0408    C0410    C0412    C0414    C0416    C0418    C0420    C0422    C0424    C0426    C0428
+
+ 1        1       1        2        2        -1       1         1       1         1       1        2        2        -1
+ 2        1       1        1        2        -1       1         2       1         1       1        1        2        -1
+ 3       -1       1        1        1         2       2        -1       1         1       1        1        2        -1
+ 4        1       1        2        1         1       1         1       2        -1       1        1        1         2
+
+Obs    C0430    C0432    C0434    C0436    C0438    C0440    C0442    C0444    C0446    C0448    C0450    C0452    C0454
+
+ 1       1        1        1        2        2        -1       1        1        1        2        2        -1       1
+ 2       1        1        1        2        2        -1       1        1        1        1        2        -1       1
+ 3       1        2        1        1        2        -1       1        1        1        2        2        -1       1
+ 4       1        1        1        1        2        -1       1        2        1        1        1         1       2
+
+Obs    C0456    REPFWT1    IC1    C0391    C0393    C0395    C0397    C0399    C0401    C0403    C0405    C0407    C0409
+
+ 1        1        10       1       .        .        .        .        .        .        .        .        .        .
+ 2        2        11       1       .        .        .        .        .        .        .        .        .        .
+ 3        1        12       1       .        .        .        .        .        .        .        .        .        .
+ 4       -1        13       1       .        .        .        .        .        .        .        .        .        .
+
+Obs    C0411    C0413    C0415    C0417    C0419    C0421    C0423    C0425    C0427    C0429    C0431    C0433    C0435
+
+ 1       .        .        .        .        .        .        .        .        .        .        .        .        .
+ 2       .        .        .        .        .        .        .        .        .        .        .        .        .
+ 3       .        .        .        .        .        .        .        .        .        .        .        .        .
+ 4       .        .        .        .        .        .        .        .        .        .        .        .        .
+
+Obs    C0437    C0439    C0441    C0443    C0445    C0447    C0449    C0451    C0453    C0455
+
+ 1       .        .        .        .        .        .        .        .        .        .
+ 2       .        .        .        .        .        .        .        .        .        .
+ 3       .        .        .        .        .        .        .        .        .        .
+ 4       .        .        .        .        .        .        .        .        .        .
+
+
+                                                   The Jenner System               18:03 Friday, December 18, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        SCHOOL.SUBSET          Observations          4
+                         Member Type          DATA                   Variables             22
+                         Engine               PARQUET                Indexes               0
+                         Created              12/18/2026 18:03:09    Observation Length    176
+                         Last Modified        12/18/2026 18:03:09    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+                                         Data Set Page Size  16384
+                                         Max Obs per Page    92
+                                         Filename            ././subset.parquet
+                                         Release Created     1.5.144
+                                         Host Created        LINUX
+                                         Inode Number        16548029
+                                         Access Permission   rw-r--r--
+                                         File Size (bytes)   16114
+
+
+                                       Alphabetic List of Variables and Attributes
+
+                                    #    Variable                         Type    Len
+
+                                   17    BusPrivilege_Loss_Misbehavior    Num       8
+                                    1    C0280                            Num       8
+                                    2    C0306                            Num       8
+                                    3    C0308                            Num       8
+                                    5    C0374                            Num       8
+                                    4    C0688_R                          Num       8
+                                   18    Corporal_Punishment              Num       8
+                                   20    Detention_Saturday_School        Num       8
+                                   15    Inside_Disciplinary_Plan         Num       8
+                                   12    Inside_Suspend_No_Services       Num       8
+                                   13    Inside_Suspend_With_Services     Num       8
+                                   16    Outside_Disciplinary_Plan        Num       8
+                                   10    Outside_Suspend_No_Services      Num       8
+                                   11    Outside_Suspend_With_Services    Num       8
+                                   14    Referral_School_Counselor        Num       8
+                                    6    Removal_No_Services              Num       8
+                                    7    Removal_Tutoring                 Num       8
+                                   22    Require_Community_Service        Num       8
+                                   19    School_Probation                 Num       8
+                                   21    Student_Privileges_Loss          Num       8
+                                    9    Transfer_Regular                 Num       8
+                                    8    Transfer_Specialize              Num       8
+
+
+                                                   The Jenner System               18:03 Friday, December 18, 2026     4
+
+                                                           O                             B
+                                                           u         I                   u
+                                                      O    t         n                   s
+                                                      u    s    I    s                   P
+                                                      t    i    n    i    R         O    r              D         R
+                                                      s    d    s    d    e    I    u    i              e         e
+                                                      i    e    i    e    f    n    t    v              t    S    q
+                                                      d    _    d    _    e    s    s    i              e    t    u
+                                                      e    S    e    S    r    i    i    l              n    u    i
+                                                      _    u    _    u    r    d    d    e              t    d    r
+                                  R         T         S    s    S    s    a    e    e    g    C         i    e    e
+                                  e         r         u    p    u    p    l    _    _    e    o         o    n    _
+                                  m         a         s    e    s    e    _    D    D    _    r         n    t    C
+                                  o    R    n    T    p    n    p    n    S    i    i    L    p    S    _    _    o
+                                  v    e    s    r    e    d    e    d    c    s    s    o    o    c    S    P    m
+                                  a    m    f    a    n    _    n    _    h    c    c    s    r    h    a    r    m
+                                  l    o    e    n    d    W    d    W    o    i    i    s    a    o    t    i    u
+                                  _    v    r    s    _    i    _    i    o    p    p    _    l    o    u    v    n
+                                  N    a    _    f    N    t    N    t    l    l    l    M    _    l    r    i    i
+                                  o    l    S    e    o    h    o    h    _    i    i    i    P    _    d    l    t
+                                  _    _    p    r    _    _    _    _    C    n    n    s    u    P    a    e    y
+                                  S    T    e    _    S    S    S    S    o    a    a    b    n    r    y    g    _
+                        C         e    u    c    R    e    e    e    e    u    r    r    e    i    o    _    e    S
+                        0         r    t    i    e    r    r    r    r    n    y    y    h    s    b    S    s    e
+         C    C    C    6    C    v    o    a    g    v    v    v    v    s    _    _    a    h    a    c    _    r
+         0    0    0    8    0    i    r    l    u    i    i    i    i    e    P    P    v    m    t    h    L    v
+    O    2    3    3    8    3    c    i    i    l    c    c    c    c    l    l    l    i    e    i    o    o    i
+    b    8    0    0    _    7    e    n    z    a    e    e    e    e    o    a    a    o    n    o    o    s    c
+    s    0    6    8    R    4    s    g    e    r    s    s    s    s    r    n    n    r    t    n    l    s    e
+
+    1    1    2    2    1    5    2    3    1    2    3    1    2    2    3    1    2    3    1    2    3    1    2
+    2    2    2    2    2    4    3    1    2    2    2    1    3    2    2    1    2    3    1    2    2    1    3
+    3    3    1    2    3    3    1    2    3    1    2    3    1    2    2    1    3    2    1    2    3    1    2
+    4    1    2    1    4    2    2    1    1    2    3    2    2    1    2    3    2    2    1    3    2    2    1
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-18T18:03:16.604469Z",
+  "_captured_run_id": "r_9380dc92bf1c4f6594275759845f49a6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 4 observations read from the data set SCHOOL.SCHOOL_VIOLENCE_DATASET.",
+    "NOTE: The data set SCHOOL.SUBSET has 4 observations and 22 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
